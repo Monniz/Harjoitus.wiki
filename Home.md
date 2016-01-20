@@ -2,4 +2,4 @@ Welcome to the Harjoitus wiki!
 
 blank
 
-![](https://openclipart.org/detail/133789/black-cat)
+![]<a href="https://openclipart.org/detail/133789/black-cat"><img src="https://openclipart.org/download/133789/004.svg" /></a>
